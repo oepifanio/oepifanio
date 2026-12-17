@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/header-lucas.svg" alt="Lucas Epifânio — Software · Dados · Produto" width="100%" />
+<img src="./assets/header-ciano.svg" alt="Lucas Epifânio — Software · Dados · Produto" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=9CA3AF&center=true&vCenter=true&width=720&lines=C%C3%B3digo+que+sai+do+papel+e+vai+pro+ar;Servidores+RedM+feitos+sob+medida;Dashboards+que+mostram+o+que+importa;Aprendendo+algo+novo+todo+dia" alt="Digitando..." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00CFFF&center=true&vCenter=true&width=720&lines=C%C3%B3digo+que+sai+do+papel+e+vai+pro+ar;Servidores+RedM+feitos+sob+medida;Dashboards+que+mostram+o+que+importa;Aprendendo+algo+novo+todo+dia" alt="Digitando..." />
 
 <br>
 
@@ -19,7 +19,7 @@ Gosto de pegar um problema complicado e entregar algo **simples de usar**, útil
 Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **automações**, **sistemas de gestão** e **produtos SaaS**, além de programar para **servidores RedM e FiveM** (scripts, interfaces e integração com banco de dados). Em todos eles busco o mesmo: processos organizados, entrega eficiente e uma experiência boa para quem usa.
 
 <div align="center">
-  <img src="./assets/terminal-config.svg" alt="lucas.config.js — perfil" width="88%" />
+  <img src="./assets/terminal-ciano.svg" alt="lucas.config.js — perfil" width="88%" />
 </div>
 
 <br>
@@ -55,7 +55,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 
 ### `03` &nbsp;Stack
 
-<img src="./assets/stack-dev.svg" alt="Stack: Dados (Python, SQL, MySQL, PostgreSQL, SQLite), Front-end (JavaScript, TypeScript, React, Refine, HTML5, CSS), Back-end e Games (Node.js, Express, Lua, RedM, FiveM), Cloud (Cloudflare, R2, Workers), Ferramentas (Git, GitHub, VS Code, ESLint)" width="100%" />
+<img src="./assets/stack-ciano.svg" alt="Stack: Dados (Python, SQL, MySQL, PostgreSQL, SQLite), Front-end (JavaScript, TypeScript, React, Refine, HTML5, CSS), Back-end e Games (Node.js, Express, Lua, RedM, FiveM), Cloud (Cloudflare, R2, Workers), Ferramentas (Git, GitHub, VS Code, ESLint)" width="100%" />
 
 <br>
 
@@ -63,11 +63,11 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=oepifanio&hide_border=true&border_radius=12&background=0D0E11&stroke=2A2D33&ring=8FB4FF&fire=8FB4FF&currStreakNum=F3F4F6&sideNums=F3F4F6&currStreakLabel=D1D5DB&sideLabels=9CA3AF&dates=6B7280&locale=pt_BR" />
+<img src="https://streak-stats.demolab.com/?user=oepifanio&hide_border=true&border_radius=12&background=080B12&stroke=153443&ring=00CFFF&fire=00CFFF&currStreakNum=F3F4F6&sideNums=F3F4F6&currStreakLabel=D1D5DB&sideLabels=8BA3B8&dates=6B7280&locale=pt_BR" />
 
 <br><br>
 
-<img src="https://ghchart.rshah.org/8FB4FF/oepifanio" alt="Contribuições no último ano" width="100%" />
+<img src="https://ghchart.rshah.org/00CFFF/oepifanio" alt="Contribuições no último ano" width="100%" />
 
 <br><br>
 
@@ -101,7 +101,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
       <h4>Portal da comunidade</h4>
       <sub>Apresentação do servidor, informações para novos jogadores e canal oficial da comunidade, com front-end responsivo e assets servidos pela Cloudflare.</sub>
       <br><br>
-      <img src="https://img.shields.io/badge/React-16181D?style=flat-square&logo=react&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-16181D?style=flat-square&logo=javascript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/HTML5-16181D?style=flat-square&logo=html5&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/CSS-16181D?style=flat-square&logo=css&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Cloudflare-16181D?style=flat-square&logo=cloudflare&logoColor=D1D5DB" />
+      <img src="https://img.shields.io/badge/React-101827?style=flat-square&logo=react&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-101827?style=flat-square&logo=javascript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/HTML5-101827?style=flat-square&logo=html5&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/CSS-101827?style=flat-square&logo=css&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Cloudflare-101827?style=flat-square&logo=cloudflare&logoColor=D1D5DB" />
       <br><br>
     </td>
     <td width="33%" valign="top">
@@ -109,7 +109,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
       <h4>Plataforma de Dev</h4>
       <sub>Painel interno da equipe construído com Refine e TypeScript: gestão do projeto, dados centralizados e um front-end padronizado com lint para manter a base de código consistente.</sub>
       <br><br>
-      <img src="https://img.shields.io/badge/TypeScript-16181D?style=flat-square&logo=typescript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/React-16181D?style=flat-square&logo=react&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Refine-16181D?style=flat-square&logo=refine&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/HTML5-16181D?style=flat-square&logo=html5&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/CSS-16181D?style=flat-square&logo=css&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/ESLint-16181D?style=flat-square&logo=eslint&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Node.js-16181D?style=flat-square&logo=nodedotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Express-16181D?style=flat-square&logo=express&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/MySQL-16181D?style=flat-square&logo=mysql&logoColor=D1D5DB" />
+      <img src="https://img.shields.io/badge/TypeScript-101827?style=flat-square&logo=typescript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/React-101827?style=flat-square&logo=react&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Refine-101827?style=flat-square&logo=refine&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/HTML5-101827?style=flat-square&logo=html5&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/CSS-101827?style=flat-square&logo=css&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/ESLint-101827?style=flat-square&logo=eslint&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Node.js-101827?style=flat-square&logo=nodedotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Express-101827?style=flat-square&logo=express&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/MySQL-101827?style=flat-square&logo=mysql&logoColor=D1D5DB" />
       <br><br>
     </td>
     <td width="33%" valign="top">
@@ -117,16 +117,16 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
       <h4>Servidor RedM</h4>
       <sub>Repositório próprio com os sistemas de gameplay, as interfaces (NUI) e a integração com o banco de dados, tudo feito sob medida para a cidade.</sub>
       <br><br>
-      <img src="https://img.shields.io/badge/RedM-16181D?style=flat-square" /> <img src="https://img.shields.io/badge/Lua-16181D?style=flat-square&logo=lua&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-16181D?style=flat-square&logo=javascript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/TypeScript-16181D?style=flat-square&logo=typescript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/React-16181D?style=flat-square&logo=react&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/HTML5-16181D?style=flat-square&logo=html5&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/CSS-16181D?style=flat-square&logo=css&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Node.js-16181D?style=flat-square&logo=nodedotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/MySQL-16181D?style=flat-square&logo=mysql&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/SQL-16181D?style=flat-square" />
+      <img src="https://img.shields.io/badge/RedM-101827?style=flat-square" /> <img src="https://img.shields.io/badge/Lua-101827?style=flat-square&logo=lua&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-101827?style=flat-square&logo=javascript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/TypeScript-101827?style=flat-square&logo=typescript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/React-101827?style=flat-square&logo=react&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/HTML5-101827?style=flat-square&logo=html5&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/CSS-101827?style=flat-square&logo=css&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Node.js-101827?style=flat-square&logo=nodedotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/MySQL-101827?style=flat-square&logo=mysql&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/SQL-101827?style=flat-square" />
       <br><br>
     </td>
   </tr>
   <tr>
     <td colspan="3" align="center">
       <br>
-      <a href="https://downtownroleplay.com.br/"><img src="./assets/botoes/site.svg?v=2" alt="Site" height="40" /></a>
-      <a href="https://dev.downtownrp.com.br/"><img src="./assets/botoes/painel-dev.svg?v=2" alt="Painel Dev" height="40" /></a>
-      <a href="https://connect.downtownroleplay.com.br/"><img src="./assets/botoes/conectar-servidor.svg?v=2" alt="Conectar ao servidor" height="40" /></a>
+      <a href="https://downtownroleplay.com.br/"><img src="./assets/botoes/site-ciano.svg?v=2" alt="Site" height="40" /></a>
+      <a href="https://dev.downtownrp.com.br/"><img src="./assets/botoes/painel-dev-ciano.svg?v=2" alt="Painel Dev" height="40" /></a>
+      <a href="https://connect.downtownroleplay.com.br/"><img src="./assets/botoes/conectar-servidor-ciano.svg?v=2" alt="Conectar ao servidor" height="40" /></a>
       <br><br>
     </td>
   </tr>
@@ -152,7 +152,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
       <h4>Painel interativo</h4>
       <sub>Telas com gráficos e filtros para explorar a atividade dos jogadores: métricas, evolução ao longo do tempo e comparativos.</sub>
       <br><br>
-      <img src="https://img.shields.io/badge/React-16181D?style=flat-square&logo=react&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-16181D?style=flat-square&logo=javascript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/HTML5-16181D?style=flat-square&logo=html5&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/CSS-16181D?style=flat-square&logo=css&logoColor=D1D5DB" />
+      <img src="https://img.shields.io/badge/React-101827?style=flat-square&logo=react&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-101827?style=flat-square&logo=javascript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/HTML5-101827?style=flat-square&logo=html5&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/CSS-101827?style=flat-square&logo=css&logoColor=D1D5DB" />
       <br><br>
     </td>
     <td width="33%" valign="top">
@@ -160,7 +160,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
       <h4>Camada de dados</h4>
       <sub>Servidor que reúne as informações, aplica as regras de cálculo dos indicadores e entrega tudo pronto para o painel.</sub>
       <br><br>
-      <img src="https://img.shields.io/badge/Node.js-16181D?style=flat-square&logo=nodedotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Express-16181D?style=flat-square&logo=express&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-16181D?style=flat-square&logo=javascript&logoColor=D1D5DB" />
+      <img src="https://img.shields.io/badge/Node.js-101827?style=flat-square&logo=nodedotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Express-101827?style=flat-square&logo=express&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-101827?style=flat-square&logo=javascript&logoColor=D1D5DB" />
       <br><br>
     </td>
     <td width="33%" valign="top">
@@ -168,14 +168,14 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
       <h4>Consultas e indicadores</h4>
       <sub>Modelagem e consultas otimizadas no banco para os números carregarem rápido, mesmo com muito histórico.</sub>
       <br><br>
-      <img src="https://img.shields.io/badge/MySQL-16181D?style=flat-square&logo=mysql&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/SQL-16181D?style=flat-square" />
+      <img src="https://img.shields.io/badge/MySQL-101827?style=flat-square&logo=mysql&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/SQL-101827?style=flat-square" />
       <br><br>
     </td>
   </tr>
   <tr>
     <td colspan="3" align="center">
       <br>
-      <a href="https://www.dashplayer.com.br/"><img src="./assets/botoes/visitar-site.svg?v=2" alt="Visitar site" height="40" /></a>
+      <a href="https://www.dashplayer.com.br/"><img src="./assets/botoes/visitar-site-ciano.svg?v=2" alt="Visitar site" height="40" /></a>
       <br><br>
     </td>
   </tr>
@@ -189,10 +189,10 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 
 Tem um projeto em mente, um servidor para tirar do papel ou um painel para organizar seus dados? Vamos conversar.
 
-<a href="https://www.linkedin.com/in/lucas-epifanio-1690303b5/"><img src="https://img.shields.io/badge/LinkedIn-111318?style=for-the-badge&logo=linkedin&logoColor=E5E7EB" /></a>
-<a href="https://www.instagram.com/lucasepi/"><img src="https://img.shields.io/badge/Instagram-111318?style=for-the-badge&logo=instagram&logoColor=E5E7EB" /></a>
-<a href="https://discord.com/users/362379800326832128"><img src="https://img.shields.io/badge/Discord-epifanio-111318?style=for-the-badge&logo=discord&logoColor=E5E7EB" /></a>
-<img src="https://komarev.com/ghpvc/?username=oepifanio&color=111318&style=for-the-badge&label=VISITAS" />
+<a href="https://www.linkedin.com/in/lucas-epifanio-1690303b5/"><img src="https://img.shields.io/badge/LinkedIn-0D1120?style=for-the-badge&logo=linkedin&logoColor=E5E7EB" /></a>
+<a href="https://www.instagram.com/lucasepi/"><img src="https://img.shields.io/badge/Instagram-0D1120?style=for-the-badge&logo=instagram&logoColor=E5E7EB" /></a>
+<a href="https://discord.com/users/362379800326832128"><img src="https://img.shields.io/badge/Discord-epifanio-0D1120?style=for-the-badge&logo=discord&logoColor=E5E7EB" /></a>
+<img src="https://komarev.com/ghpvc/?username=oepifanio&color=0D1120&style=for-the-badge&label=VISITAS" />
 
 </div>
 
