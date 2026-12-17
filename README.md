@@ -132,21 +132,47 @@ Sou desenvolvedor e gosto de ver as coisas funcionando de verdade. Trabalho com 
 
 <table>
   <tr>
-    <td width="100%" valign="top">
+    <td colspan="3">
       <br>
-      <img src="./assets/dash-player.png" alt="Logo Dash Player" height="72" align="left" />
-      &nbsp;&nbsp;<sub><code>DADOS · DASHBOARD</code></sub>
+      <img src="./assets/dash-player.png" alt="Logo Dash Player" height="96" align="left" />
+      &nbsp;&nbsp;<sub><code>DADOS</code> &nbsp; <code>DASHBOARD</code></sub>
       <h3>&nbsp;&nbsp;Dash Player</h3>
       <sub>&nbsp;&nbsp;Dados · KPIs · Visualização</sub>
       <br clear="left"><br>
-      <sub>Painel que transforma dados de jogadores em indicadores visuais: métricas de atividade, evolução ao longo do tempo e comparativos, com consultas otimizadas no banco e uma interface interativa para explorar os números.</sub>
+      <p>O Dash Player transforma dados de jogadores em <b>indicadores visuais</b> que qualquer pessoa entende. Métricas de atividade, evolução ao longo do tempo e comparativos ficam reunidos em um só painel, com consultas otimizadas no banco e uma interface interativa para explorar os números. Cada camada, da <b>interface</b> à <b>API</b> e ao <b>banco</b>, foi pensada para entregar a informação certa, rápido.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <sub><code>01 · INTERFACE</code></sub>
+      <h4>Painel interativo</h4>
+      <sub>Telas com gráficos e filtros para explorar a atividade dos jogadores: métricas, evolução ao longo do tempo e comparativos.</sub>
       <br><br>
-      <img src="https://img.shields.io/badge/React-16181D?style=flat-square&logo=react&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-16181D?style=flat-square&logo=javascript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Node.js-16181D?style=flat-square&logo=nodedotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Express-16181D?style=flat-square&logo=express&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/SQL-16181D?style=flat-square" /> <img src="https://img.shields.io/badge/MySQL-16181D?style=flat-square&logo=mysql&logoColor=D1D5DB" />
+      <img src="https://img.shields.io/badge/React-16181D?style=flat-square&logo=react&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-16181D?style=flat-square&logo=javascript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/HTML5-16181D?style=flat-square&logo=html5&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/CSS-16181D?style=flat-square&logo=css&logoColor=D1D5DB" />
       <br><br>
-      <div align="center">
-        <a href="https://www.dashplayer.com.br/"><img src="./assets/botoes/visitar-site.svg" alt="Visitar site" height="40" /></a>
-      </div>
+    </td>
+    <td width="33%" valign="top">
+      <sub><code>02 · API</code></sub>
+      <h4>Camada de dados</h4>
+      <sub>Servidor que reúne as informações, aplica as regras de cálculo dos indicadores e entrega tudo pronto para o painel.</sub>
+      <br><br>
+      <img src="https://img.shields.io/badge/Node.js-16181D?style=flat-square&logo=nodedotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Express-16181D?style=flat-square&logo=express&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-16181D?style=flat-square&logo=javascript&logoColor=D1D5DB" />
+      <br><br>
+    </td>
+    <td width="33%" valign="top">
+      <sub><code>03 · BANCO</code></sub>
+      <h4>Consultas e indicadores</h4>
+      <sub>Modelagem e consultas otimizadas no banco para os números carregarem rápido, mesmo com muito histórico.</sub>
+      <br><br>
+      <img src="https://img.shields.io/badge/MySQL-16181D?style=flat-square&logo=mysql&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/SQL-16181D?style=flat-square" />
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center">
       <br>
+      <a href="https://www.dashplayer.com.br/"><img src="./assets/botoes/visitar-site.svg" alt="Visitar site" height="40" /></a>
+      <br><br>
     </td>
   </tr>
 </table>
