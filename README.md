@@ -51,7 +51,7 @@ Sou desenvolvedor e gosto de ver as coisas funcionando de verdade. Trabalho com 
 
 ### `03` &nbsp;Stack
 
-<img src="./assets/stack.svg?v=2" alt="Stack: Dados (Python, SQL, MySQL, PostgreSQL, SQLite), Front-end (JavaScript, TypeScript, React, Refine, HTML5, CSS), Back-end (Node.js, Express, Lua, RedM), Cloud (Cloudflare, R2, Workers), Ferramentas (Git, GitHub, VS Code, ESLint)" width="100%" />
+<img src="./assets/stack-colunas.svg" alt="Stack: Dados (Python, SQL, MySQL, PostgreSQL, SQLite), Front-end (JavaScript, TypeScript, React, Refine, HTML5, CSS), Back-end (Node.js, Express, Lua, RedM), Cloud (Cloudflare, R2, Workers), Ferramentas (Git, GitHub, VS Code, ESLint)" width="100%" />
 
 <br>
 
