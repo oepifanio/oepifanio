@@ -63,18 +63,18 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=lucasepifaniodev&hide_border=true&border_radius=12&background=0D0E11&stroke=2A2D33&ring=8FB4FF&fire=8FB4FF&currStreakNum=F3F4F6&sideNums=F3F4F6&currStreakLabel=D1D5DB&sideLabels=9CA3AF&dates=6B7280&locale=pt_BR" />
+<img src="https://streak-stats.demolab.com/?user=oepifanio&hide_border=true&border_radius=12&background=0D0E11&stroke=2A2D33&ring=8FB4FF&fire=8FB4FF&currStreakNum=F3F4F6&sideNums=F3F4F6&currStreakLabel=D1D5DB&sideLabels=9CA3AF&dates=6B7280&locale=pt_BR" />
 
 <br><br>
 
-<img src="https://ghchart.rshah.org/8FB4FF/lucasepifaniodev" alt="Contribuições no último ano" width="100%" />
+<img src="https://ghchart.rshah.org/8FB4FF/oepifanio" alt="Contribuições no último ano" width="100%" />
 
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucasepifaniodev/lucasepifaniodev/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucasepifaniodev/lucasepifaniodev/output/snake-light.svg" />
-  <img alt="Contribuições" src="https://raw.githubusercontent.com/lucasepifaniodev/lucasepifaniodev/output/snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oepifanio/oepifanio/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oepifanio/oepifanio/output/snake-light.svg" />
+  <img alt="Contribuições" src="https://raw.githubusercontent.com/oepifanio/oepifanio/output/snake-dark.svg" width="100%" />
 </picture>
 
 </div>
@@ -192,7 +192,7 @@ Tem um projeto em mente, um servidor para tirar do papel ou um painel para organ
 <a href="https://www.linkedin.com/in/lucas-epifanio-1690303b5/"><img src="https://img.shields.io/badge/LinkedIn-111318?style=for-the-badge&logo=linkedin&logoColor=E5E7EB" /></a>
 <a href="https://www.instagram.com/lucasepi/"><img src="https://img.shields.io/badge/Instagram-111318?style=for-the-badge&logo=instagram&logoColor=E5E7EB" /></a>
 <a href="https://discord.com/users/362379800326832128"><img src="https://img.shields.io/badge/Discord-epifanio-111318?style=for-the-badge&logo=discord&logoColor=E5E7EB" /></a>
-<img src="https://komarev.com/ghpvc/?username=lucasepifaniodev&color=111318&style=for-the-badge&label=VISITAS" />
+<img src="https://komarev.com/ghpvc/?username=oepifanio&color=111318&style=for-the-badge&label=VISITAS" />
 
 </div>
 
