@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg?v=2" alt="Lucas Epifânio — Desenvolvedor · RedM · Dados · Front-end" width="100%" />
+<img src="./assets/header-lucas.svg" alt="Lucas Epifânio — Software · Dados · Produto" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=9CA3AF&center=true&vCenter=true&width=720&lines=C%C3%B3digo+que+sai+do+papel+e+vai+pro+ar;Servidores+RedM+feitos+sob+medida;Dashboards+que+mostram+o+que+importa;Aprendendo+algo+novo+todo+dia" alt="Digitando..." />
 
@@ -12,7 +12,11 @@
 
 ### `01` &nbsp;Sobre
 
-Sou desenvolvedor e gosto de ver as coisas funcionando de verdade. Trabalho com **servidores RedM** (Lua e JavaScript), crio **sites e painéis** e organizo **dados** para virarem números fáceis de entender. Aprendo fazendo: cada projeto novo me ensina algo que levo para o próximo.
+Analista de dados na formação, **desenvolvedor por escolha**. O que me move é construir soluções que resolvam problemas reais, não só que funcionem no papel.
+
+Gosto de pegar um problema complicado e entregar algo **simples de usar**, útil e bem feito por dentro.
+
+Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **automações**, **sistemas de gestão** e **produtos SaaS**. Em todos eles busco o mesmo: processos organizados, entrega eficiente e uma experiência boa para quem usa.
 
 <div align="center">
   <img src="./assets/terminal.svg?v=2" alt="lucas.config.js — perfil" width="88%" />
