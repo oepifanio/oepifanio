@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+<rect width="1200" height="260" rx="16" fill="#0D0E11"/>
+<rect x="0.5" y="0.5" width="1199" height="259" rx="16" fill="none" stroke="#2A2D33"/>
+<g stroke="#16181D" stroke-width="1"><path d="M60 0V260"/><path d="M120 0V260"/><path d="M180 0V260"/><path d="M240 0V260"/><path d="M300 0V260"/><path d="M360 0V260"/><path d="M420 0V260"/><path d="M480 0V260"/><path d="M540 0V260"/><path d="M600 0V260"/><path d="M660 0V260"/><path d="M720 0V260"/><path d="M780 0V260"/><path d="M840 0V260"/><path d="M900 0V260"/><path d="M960 0V260"/><path d="M1020 0V260"/><path d="M1080 0V260"/><path d="M1140 0V260"/><path d="M0 60H1200"/><path d="M0 120H1200"/><path d="M0 180H1200"/><path d="M0 240H1200"/></g>
+<text x="600" y="112" text-anchor="middle" font-family="JetBrains Mono,Consolas,monospace" font-size="54" font-weight="700" fill="#F3F4F6">Lucas Epifânio</text>
+<text x="600" y="162" text-anchor="middle" font-family="JetBrains Mono,Consolas,monospace" font-size="20" fill="#8FB4FF">Data Specialist · Data Engineering · Front-end</text>
+<rect x="540" y="190" width="120" height="3" rx="1.5" fill="#8FB4FF"/>
+</svg>
