@@ -63,7 +63,7 @@ Sou desenvolvedor e gosto de ver as coisas funcionando de verdade. Trabalho com 
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lucasepifaniodev&bg_color=0D0E11&color=9CA3AF&title_color=F3F4F6&line=E5E7EB&point=8FB4FF&area=true&area_color=8FB4FF&hide_border=true&radius=12&custom_title=Contribui%C3%A7%C3%B5es%20recentes" width="100%" />
+<img src="https://ghchart.rshah.org/8FB4FF/lucasepifaniodev" alt="Contribuições no último ano" width="100%" />
 
 <br><br>
 
