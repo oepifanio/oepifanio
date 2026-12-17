@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Lucas Epifânio — Desenvolvedor · RedM · Dados · Front-end" width="100%" />
+<img src="./assets/header.svg?v=2" alt="Lucas Epifânio — Desenvolvedor · RedM · Dados · Front-end" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=9CA3AF&center=true&vCenter=true&width=720&lines=C%C3%B3digo+que+sai+do+papel+e+vai+pro+ar;Servidores+RedM+feitos+sob+medida;Dashboards+que+mostram+o+que+importa;Aprendendo+algo+novo+todo+dia" alt="Digitando..." />
 
@@ -15,7 +15,7 @@
 Sou desenvolvedor e gosto de ver as coisas funcionando de verdade. Trabalho com **servidores RedM** (Lua e JavaScript), crio **sites e painéis** e organizo **dados** para virarem números fáceis de entender. Aprendo fazendo: cada projeto novo me ensina algo que levo para o próximo.
 
 <div align="center">
-  <img src="./assets/terminal.svg" alt="lucas.config.js — perfil" width="88%" />
+  <img src="./assets/terminal.svg?v=2" alt="lucas.config.js — perfil" width="88%" />
 </div>
 
 <br>
@@ -51,7 +51,7 @@ Sou desenvolvedor e gosto de ver as coisas funcionando de verdade. Trabalho com 
 
 ### `03` &nbsp;Stack
 
-<img src="./assets/stack.svg" alt="Stack: Dados (Python, SQL, MySQL, PostgreSQL, SQLite), Front-end (JavaScript, TypeScript, React, Refine, HTML5, CSS), Back-end (Node.js, Express, Lua, RedM), Cloud (Cloudflare, R2, Workers), Ferramentas (Git, GitHub, VS Code, ESLint)" width="100%" />
+<img src="./assets/stack.svg?v=2" alt="Stack: Dados (Python, SQL, MySQL, PostgreSQL, SQLite), Front-end (JavaScript, TypeScript, React, Refine, HTML5, CSS), Back-end (Node.js, Express, Lua, RedM), Cloud (Cloudflare, R2, Workers), Ferramentas (Git, GitHub, VS Code, ESLint)" width="100%" />
 
 <br>
 
@@ -120,9 +120,9 @@ Sou desenvolvedor e gosto de ver as coisas funcionando de verdade. Trabalho com 
   <tr>
     <td colspan="3" align="center">
       <br>
-      <a href="https://downtownroleplay.com.br/"><img src="./assets/botoes/site.svg" alt="Site" height="40" /></a>
-      <a href="https://dev.downtownrp.com.br/"><img src="./assets/botoes/painel-dev.svg" alt="Painel Dev" height="40" /></a>
-      <a href="https://connect.downtownroleplay.com.br/"><img src="./assets/botoes/conectar-servidor.svg" alt="Conectar ao servidor" height="40" /></a>
+      <a href="https://downtownroleplay.com.br/"><img src="./assets/botoes/site.svg?v=2" alt="Site" height="40" /></a>
+      <a href="https://dev.downtownrp.com.br/"><img src="./assets/botoes/painel-dev.svg?v=2" alt="Painel Dev" height="40" /></a>
+      <a href="https://connect.downtownroleplay.com.br/"><img src="./assets/botoes/conectar-servidor.svg?v=2" alt="Conectar ao servidor" height="40" /></a>
       <br><br>
     </td>
   </tr>
@@ -171,7 +171,7 @@ Sou desenvolvedor e gosto de ver as coisas funcionando de verdade. Trabalho com 
   <tr>
     <td colspan="3" align="center">
       <br>
-      <a href="https://www.dashplayer.com.br/"><img src="./assets/botoes/visitar-site.svg" alt="Visitar site" height="40" /></a>
+      <a href="https://www.dashplayer.com.br/"><img src="./assets/botoes/visitar-site.svg?v=2" alt="Visitar site" height="40" /></a>
       <br><br>
     </td>
   </tr>
