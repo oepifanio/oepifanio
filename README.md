@@ -16,10 +16,10 @@ Analista de dados na formação, **desenvolvedor por escolha**. O que me move é
 
 Gosto de pegar um problema complicado e entregar algo **simples de usar**, útil e bem feito por dentro.
 
-Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **automações**, **sistemas de gestão** e **produtos SaaS**. Em todos eles busco o mesmo: processos organizados, entrega eficiente e uma experiência boa para quem usa.
+Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **automações**, **sistemas de gestão** e **produtos SaaS**, além de programar para **servidores RedM e FiveM** (scripts, interfaces e integração com banco de dados). Em todos eles busco o mesmo: processos organizados, entrega eficiente e uma experiência boa para quem usa.
 
 <div align="center">
-  <img src="./assets/terminal.svg?v=2" alt="lucas.config.js — perfil" width="88%" />
+  <img src="./assets/terminal-config.svg" alt="lucas.config.js — perfil" width="88%" />
 </div>
 
 <br>
@@ -29,24 +29,24 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 <table>
   <tr>
     <td width="25%" valign="top">
-      <sub><code>REDM</code></sub><br><br>
+      <sub><code>REDM · FIVEM</code></sub><br><br>
       <b>Servidores de roleplay</b><br>
-      <sub>Sistemas de gameplay, interfaces (NUI) e integração com banco de dados, em Lua e JavaScript.</sub>
+      <sub>Programação em Lua e JavaScript: sistemas de gameplay, interfaces (NUI) e integração com banco de dados.</sub>
     </td>
     <td width="25%" valign="top">
-      <sub><code>WEB</code></sub><br><br>
-      <b>Sites e painéis</b><br>
-      <sub>Páginas responsivas e painéis internos em React, pensados para quem vai usar no dia a dia.</sub>
+      <sub><code>WEB · MOBILE</code></sub><br><br>
+      <b>Sites e aplicativos</b><br>
+      <sub>Aplicações web e apps mobile pensados para quem vai usar no dia a dia, com interface clara e rápida.</sub>
+    </td>
+    <td width="25%" valign="top">
+      <sub><code>SAAS · GESTÃO</code></sub><br><br>
+      <b>Sistemas e automações</b><br>
+      <sub>Sistemas de gestão, produtos SaaS e automações que organizam processos e economizam tempo.</sub>
     </td>
     <td width="25%" valign="top">
       <sub><code>DADOS</code></sub><br><br>
       <b>Banco e indicadores</b><br>
-      <sub>Modelagem em SQL e dashboards que mostram a atividade do projeto de forma clara.</sub>
-    </td>
-    <td width="25%" valign="top">
-      <sub><code>PUBLICAÇÃO</code></sub><br><br>
-      <b>Do código ao ar</b><br>
-      <sub>Deploy e entrega de arquivos com Cloudflare, para tudo carregar rápido.</sub>
+      <sub>Modelagem em SQL e dashboards que transformam números em informação fácil de entender.</sub>
     </td>
   </tr>
 </table>
@@ -55,7 +55,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 
 ### `03` &nbsp;Stack
 
-<img src="./assets/stack-colunas.svg" alt="Stack: Dados (Python, SQL, MySQL, PostgreSQL, SQLite), Front-end (JavaScript, TypeScript, React, Refine, HTML5, CSS), Back-end (Node.js, Express, Lua, RedM), Cloud (Cloudflare, R2, Workers), Ferramentas (Git, GitHub, VS Code, ESLint)" width="100%" />
+<img src="./assets/stack-dev.svg" alt="Stack: Dados (Python, SQL, MySQL, PostgreSQL, SQLite), Front-end (JavaScript, TypeScript, React, Refine, HTML5, CSS), Back-end e Games (Node.js, Express, Lua, RedM, FiveM), Cloud (Cloudflare, R2, Workers), Ferramentas (Git, GitHub, VS Code, ESLint)" width="100%" />
 
 <br>
 
