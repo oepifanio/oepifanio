@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" font-family="JetBrains Mono,Consolas,monospace">
 <rect width="800" height="290" rx="12" fill="#0D0E11" stroke="#2A2D33"/>
-<circle cx="24" cy="22" r="6" fill="#3A3D44"/><circle cx="44" cy="22" r="6" fill="#3A3D44"/><circle cx="64" cy="22" r="6" fill="#3A3D44"/>
-<text x="30" y="68" font-size="15" fill="#8FB4FF">SELECT <tspan fill="#E5E7EB">area, foco, stack</tspan></text>
-<text x="30" y="90" font-size="15" fill="#8FB4FF">FROM   <tspan fill="#E5E7EB">lucas.competencias;</tspan></text>
-<path d="M30 108H770" stroke="#2A2D33"/>
-<g font-size="12" fill="#6B7280"><text x="30" y="132">area</text><text x="270" y="132">foco</text><text x="540" y="132">stack</text></g>
-<text x="30" y="150" font-size="15" fill="#E5E7EB">Data Engineering  </text><text x="270" y="150" font-size="15" fill="#9CA3AF">Pipelines e modelagem</text><text x="540" y="150" font-size="15" fill="#8FB4FF">Python, SQL, MySQL</text><text x="30" y="178" font-size="15" fill="#E5E7EB">Analytics         </text><text x="270" y="178" font-size="15" fill="#9CA3AF">KPIs e análises</text><text x="540" y="178" font-size="15" fill="#8FB4FF">SQL, Dashboards</text><text x="30" y="206" font-size="15" fill="#E5E7EB">Front-end         </text><text x="270" y="206" font-size="15" fill="#9CA3AF">Interfaces e interações</text><text x="540" y="206" font-size="15" fill="#8FB4FF">React, TypeScript</text><text x="30" y="234" font-size="15" fill="#E5E7EB">Cloud             </text><text x="270" y="234" font-size="15" fill="#9CA3AF">Edge e entrega</text><text x="540" y="234" font-size="15" fill="#8FB4FF">Cloudflare R2, Workers</text>
+<path d="M0 44H800" stroke="#2A2D33"/>
+<rect x="16" y="10" width="170" height="34" rx="8" fill="#16181D"/><rect x="16" y="42" width="170" height="2" fill="#8FB4FF"/>
+<text x="32" y="32" font-size="13" fill="#D1D5DB">lucas.config.js</text>
+<text x="50" y="82" font-size="15" fill="#8FB4FF">export default <tspan fill="#6B7280">{</tspan></text>
+<text x="50" y="112" font-size="15" fill="#E5E7EB">nome<tspan fill="#6B7280">:</tspan> <tspan fill="#8FB4FF">'Lucas Epifânio'</tspan><tspan fill="#6B7280">,</tspan></text><text x="50" y="140" font-size="15" fill="#E5E7EB">foco<tspan fill="#6B7280">:</tspan> <tspan fill="#8FB4FF">["RedM", "Dados", "Front-end"]</tspan><tspan fill="#6B7280">,</tspan></text><text x="50" y="168" font-size="15" fill="#E5E7EB">linguagens<tspan fill="#6B7280">:</tspan> <tspan fill="#8FB4FF">["Lua", "JavaScript", "TypeScript", "SQL"]</tspan><tspan fill="#6B7280">,</tspan></text><text x="50" y="196" font-size="15" fill="#E5E7EB">gosto_de<tspan fill="#6B7280">:</tspan> <tspan fill="#8FB4FF">'sistemas que funcionam de verdade'</tspan><tspan fill="#6B7280">,</tspan></text><text x="50" y="224" font-size="15" fill="#E5E7EB">status<tspan fill="#6B7280">:</tspan> <tspan fill="#8FB4FF">'construindo no Downtown RP'</tspan><tspan fill="#6B7280">,</tspan></text>
+<text x="30" y="262" font-size="15" fill="#6B7280">}</text>
 </svg>

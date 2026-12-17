@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Lucas Epifânio — Data Specialist · Data Engineering · Front-end" width="100%" />
+<img src="./assets/header.svg" alt="Lucas Epifânio — Desenvolvedor · RedM · Dados · Front-end" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=9CA3AF&center=true&vCenter=true&width=720&lines=Transformo+dados+brutos+em+KPIs+que+orientam+decis%C3%B5es;Pipelines+confi%C3%A1veis%2C+do+banco+ao+dashboard;Interfaces+que+tornam+dados+f%C3%A1ceis+de+explorar;Performance+na+edge+com+Cloudflare" alt="Digitando..." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=9CA3AF&center=true&vCenter=true&width=720&lines=C%C3%B3digo+que+sai+do+papel+e+vai+pro+ar;Servidores+RedM+feitos+sob+medida;Dashboards+que+mostram+o+que+importa;Aprendendo+algo+novo+todo+dia" alt="Digitando..." />
 
 <br>
 
@@ -12,37 +12,37 @@
 
 ### `01` &nbsp;Sobre
 
-Sou especialista em dados com um pé no front-end. Construo **pipelines** que levam o dado da origem até o **indicador certo**, modelo bancos pensando em quem vai consultar, e desenvolvo **interfaces** que tornam essas informações simples de explorar. Quando performance importa, levo a entrega para a **edge** com Cloudflare.
+Sou desenvolvedor e gosto de ver as coisas funcionando de verdade. Trabalho com **servidores RedM** (Lua e JavaScript), crio **sites e painéis** e organizo **dados** para virarem números fáceis de entender. Aprendo fazendo: cada projeto novo me ensina algo que levo para o próximo.
 
 <div align="center">
-  <img src="./assets/terminal.svg" alt="SELECT area, foco, stack FROM lucas.competencias" width="88%" />
+  <img src="./assets/terminal.svg" alt="lucas.config.js — perfil" width="88%" />
 </div>
 
 <br>
 
-### `02` &nbsp;O que eu faço
+### `02` &nbsp;No que eu trabalho
 
 <table>
   <tr>
     <td width="25%" valign="top">
-      <sub><code>DATA ENGINEERING</code></sub><br><br>
-      <b>Pipelines & modelagem</b><br>
-      <sub>ETL, integração de fontes, modelagem relacional e queries otimizadas para volume.</sub>
+      <sub><code>REDM</code></sub><br><br>
+      <b>Servidores de roleplay</b><br>
+      <sub>Sistemas de gameplay, interfaces (NUI) e integração com banco de dados, em Lua e JavaScript.</sub>
     </td>
     <td width="25%" valign="top">
-      <sub><code>ANALYTICS</code></sub><br><br>
-      <b>KPIs & análises</b><br>
-      <sub>Definição de métricas, análises exploratórias e indicadores que viram decisão.</sub>
+      <sub><code>WEB</code></sub><br><br>
+      <b>Sites e painéis</b><br>
+      <sub>Páginas responsivas e painéis internos em React, pensados para quem vai usar no dia a dia.</sub>
     </td>
     <td width="25%" valign="top">
-      <sub><code>FRONT-END</code></sub><br><br>
-      <b>Interfaces & interações</b><br>
-      <sub>Dashboards e telas responsivas, com interações que deixam o dado legível.</sub>
+      <sub><code>DADOS</code></sub><br><br>
+      <b>Banco e indicadores</b><br>
+      <sub>Modelagem em SQL e dashboards que mostram a atividade do projeto de forma clara.</sub>
     </td>
     <td width="25%" valign="top">
-      <sub><code>CLOUD</code></sub><br><br>
-      <b>Edge & entrega</b><br>
-      <sub>Cloudflare R2 e Workers para servir dados e assets com baixa latência.</sub>
+      <sub><code>PUBLICAÇÃO</code></sub><br><br>
+      <b>Do código ao ar</b><br>
+      <sub>Deploy e entrega de arquivos com Cloudflare, para tudo carregar rápido.</sub>
     </td>
   </tr>
 </table>
@@ -157,7 +157,7 @@ Sou especialista em dados com um pé no front-end. Construo **pipelines** que le
 
 <div align="center">
 
-Tem dados espalhados e precisa de indicadores confiáveis? Um dashboard que as pessoas realmente usem? Vamos conversar.
+Tem um projeto em mente, um servidor para tirar do papel ou um painel para organizar seus dados? Vamos conversar.
 
 <a href="https://www.linkedin.com/in/lucas-epifanio-1690303b5/"><img src="https://img.shields.io/badge/LinkedIn-111318?style=for-the-badge&logo=linkedin&logoColor=E5E7EB" /></a>
 <a href="https://www.instagram.com/lucasepi/"><img src="https://img.shields.io/badge/Instagram-111318?style=for-the-badge&logo=instagram&logoColor=E5E7EB" /></a>
@@ -169,5 +169,5 @@ Tem dados espalhados e precisa de indicadores confiáveis? Um dashboard que as p
 <br>
 
 <div align="center">
-<sub><code>SELECT 'obrigado pela visita' AS mensagem;</code></sub>
+<sub><code>// valeu pela visita :)</code></sub>
 </div>
