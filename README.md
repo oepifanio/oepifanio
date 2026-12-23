@@ -84,7 +84,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     <td colspan="3">
       <br>
       <img src="./assets/downtown-roleplay.png" alt="Logo Downtown Roleplay" height="96" align="left" />
-      &nbsp;&nbsp;<sub><code>ECOSSISTEMA</code> &nbsp; <code>3 REPOSITÓRIOS</code></sub>
+      &nbsp;&nbsp;<img src="https://img.shields.io/badge/ECOSSISTEMA-1F6FB2?style=for-the-badge" alt="ECOSSISTEMA" height="24" /> <img src="https://img.shields.io/badge/3_REPOSIT%C3%93RIOS-1F6FB2?style=for-the-badge" alt="3 REPOSITÓRIOS" height="24" />
       <h3>&nbsp;&nbsp;Downtown Roleplay</h3>
       &nbsp;&nbsp;Site · Sistema interno de Dev · Servidor RedM
       <br clear="left"><br>
@@ -135,7 +135,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     <td colspan="3">
       <br>
       <img src="./assets/pingou.png" alt="Logo Pingou" height="96" align="left" />
-      &nbsp;&nbsp;<sub><code>PLATAFORMA</code> &nbsp; <code>PROTÓTIPO NO AR</code></sub>
+      &nbsp;&nbsp;<img src="https://img.shields.io/badge/PLATAFORMA-1F6FB2?style=for-the-badge" alt="PLATAFORMA" height="24" /> <img src="https://img.shields.io/badge/PROT%C3%93TIPO_NO_AR-1F6FB2?style=for-the-badge" alt="PROTÓTIPO NO AR" height="24" />
       <h3>&nbsp;&nbsp;Pingou</h3>
       &nbsp;&nbsp;Pix e ferramentas para todo tipo de live
       <br clear="left"><br>
@@ -185,7 +185,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     <td width="50%" valign="top">
       <br>
       <img src="./assets/dash-player.png" alt="Logo Dash Player" height="72" align="left" />
-      &nbsp;&nbsp;<sub><code>PRODUTO · FIVEM · REDM</code></sub>
+      &nbsp;&nbsp;<img src="https://img.shields.io/badge/PRODUTO_%C2%B7_FIVEM_%C2%B7_REDM-1F6FB2?style=for-the-badge" alt="PRODUTO · FIVEM · REDM" height="24" />
       <h3>&nbsp;&nbsp;Dash Player</h3>
       &nbsp;&nbsp;O painel que pertence ao player
       <br clear="left"><br>
@@ -197,7 +197,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     <td width="50%" valign="top">
       <br>
       <img src="./assets/catimbo.png" alt="Logo Catimbó" height="72" align="left" />
-      &nbsp;&nbsp;<sub><code>BOT DE DISCORD · REDM</code></sub>
+      &nbsp;&nbsp;<img src="https://img.shields.io/badge/BOT_DE_DISCORD_%C2%B7_REDM-1F6FB2?style=for-the-badge" alt="BOT DE DISCORD · REDM" height="24" />
       <h3>&nbsp;&nbsp;Bot Catimbó</h3>
       &nbsp;&nbsp;Atendimento e gestão de uma cidade RedM
       <br clear="left"><br>
