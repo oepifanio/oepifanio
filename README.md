@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header-syne.svg" alt="Lucas Epifânio — Software · Dados · Produto" width="100%" />
+<img src="./assets/header-logo.svg" alt="Lucas Epifânio — Software · Dados · Produto" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00CFFF&center=true&vCenter=true&width=720&lines=C%C3%B3digo+que+sai+do+papel+e+vai+pro+ar;Servidores+RedM+feitos+sob+medida;Dashboards+que+mostram+o+que+importa;Aprendendo+algo+novo+todo+dia" alt="Digitando..." />
 
@@ -147,7 +147,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     </td>
     <td width="50%" valign="top">
       <br>
-      <img src="./assets/portfolio.svg" alt="Logo Portfólio { E }" height="72" align="left" />
+      <img src="./assets/portfolio-logo.svg" alt="Logo Portfólio { E }" height="72" align="left" />
       &nbsp;&nbsp;<sub><code>SITE PESSOAL</code></sub>
       <h3>&nbsp;&nbsp;Portfólio { E }</h3>
       &nbsp;&nbsp;Design · Front-end · Marca
