@@ -29,23 +29,19 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 <table>
   <tr>
     <td width="25%" valign="top">
-      <sub><code>REDM · FIVEM</code></sub><br><br>
-      <b>Servidores de roleplay</b><br>
+      <img src="./assets/cards/redm.svg" alt="REDM · FIVEM: Servidores de roleplay" width="100%" /><br><br>
       Programação em Lua e JavaScript: sistemas de gameplay, interfaces (NUI) e integração com banco de dados.
     </td>
     <td width="25%" valign="top">
-      <sub><code>WEB · MOBILE · SAAS</code></sub><br><br>
-      <b>Sites, apps e sistemas</b><br>
+      <img src="./assets/cards/web.svg" alt="WEB · MOBILE · SAAS: Sites, apps e sistemas" width="100%" /><br><br>
       Aplicações web, apps mobile, sistemas de gestão e produtos SaaS com interface clara e rápida.
     </td>
     <td width="25%" valign="top">
-      <sub><code>BOTS · AUTOMAÇÃO</code></sub><br><br>
-      <b>Bots e automações</b><br>
+      <img src="./assets/cards/bots.svg" alt="BOTS · AUTOMAÇÃO: Bots e automações" width="100%" /><br><br>
       Bots para Discord, WhatsApp e Telegram, integrações com APIs e automações que economizam tempo no dia a dia.
     </td>
     <td width="25%" valign="top">
-      <sub><code>DADOS</code></sub><br><br>
-      <b>Banco e indicadores</b><br>
+      <img src="./assets/cards/dados.svg" alt="DADOS: Banco e indicadores" width="100%" /><br><br>
       Modelagem em SQL e dashboards que transformam números em informação fácil de entender.
     </td>
   </tr>
