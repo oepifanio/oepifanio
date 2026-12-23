@@ -121,7 +121,6 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     <td colspan="3" align="center">
       <br>
       <a href="https://downtownroleplay.com.br/"><img src="./assets/botoes/site-syne.svg?v=2" alt="Site" height="40" /></a>
-      <a href="https://dev.downtownrp.com.br/"><img src="./assets/botoes/painel-dev-syne.svg?v=2" alt="Painel Dev" height="40" /></a>
       <a href="https://connect.downtownroleplay.com.br/"><img src="./assets/botoes/conectar-servidor-syne.svg?v=2" alt="Conectar ao servidor" height="40" /></a>
       <br><br>
     </td>
@@ -147,14 +146,14 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     </td>
     <td width="50%" valign="top">
       <br>
-      <img src="./assets/portfolio-logo.svg" alt="Logo Portfólio { E }" height="72" align="left" />
-      &nbsp;&nbsp;<sub><code>SITE PESSOAL</code></sub>
-      <h3>&nbsp;&nbsp;Portfólio { E }</h3>
-      &nbsp;&nbsp;Design · Front-end · Marca
+      <img src="./assets/pingou.png" alt="Logo Pingou" height="72" align="left" />
+      &nbsp;&nbsp;<sub><code>PLATAFORMA · LIVE</code></sub>
+      <h3>&nbsp;&nbsp;Pingou</h3>
+      &nbsp;&nbsp;Pix e ferramentas para lives
       <br clear="left"><br>
-      Meu site pessoal: identidade em ciano e azul elétrico, marca { E }, animações e um resumo do que faço, da stack aos projetos.
+      Alertas com voz, metas, roleta, sorteios, loja de pontos e jogos 3D de chat para Twitch e Kick, tudo em um painel só. Protótipo no ar, com Pix ainda em teste.
       <br><br>
-      <img src="https://img.shields.io/badge/HTML5-101827?style=flat-square&logo=html5&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/CSS-101827?style=flat-square&logo=css&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-101827?style=flat-square&logo=javascript&logoColor=D1D5DB" />
+      <img src="https://img.shields.io/badge/Cloudflare_Workers-101827?style=flat-square&logo=cloudflareworkers&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-101827?style=flat-square&logo=javascript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Twitch-101827?style=flat-square&logo=twitch&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Kick-101827?style=flat-square&logo=kick&logoColor=D1D5DB" />
       <br><br>
     </td>
   </tr>
@@ -166,7 +165,25 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     </td>
     <td width="50%" align="center">
       <br>
-      <a href="https://oepifanio.com.br/"><img src="./assets/botoes/visitar-site-v2.svg" alt="Visitar site" height="40" /></a>
+      <a href="https://github.com/Pingou-Live"><img src="./assets/botoes/ver-github.svg" alt="Ver no GitHub" height="40" /></a>
+      <br><br>
+    </td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <br>
+      <img src="./assets/catimbo.png" alt="Logo Catimbó" height="72" align="left" />
+      &nbsp;&nbsp;<sub><code>BOT DE DISCORD · REDM</code></sub>
+      <h3>&nbsp;&nbsp;Bot Catimbó</h3>
+      &nbsp;&nbsp;Atendimento e gestão de uma cidade RedM
+      <br clear="left"><br>
+      Bot com tickets e histórico das conversas, whitelist integrada ao RSGCore, verificação por captcha, status do servidor, PIX, sorteios, lembretes, sugestões e logs. Tudo é configurado pelo próprio Discord.
+      <br><br>
+      <img src="https://img.shields.io/badge/Discord.js-101827?style=flat-square&logo=discorddotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Node.js-101827?style=flat-square&logo=nodedotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/MySQL-101827?style=flat-square&logo=mysql&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/RedM-101827?style=flat-square" />
+      <br><br>
+      <sub><code>REPOSITÓRIO PRIVADO</code></sub>
       <br><br>
     </td>
   </tr>
