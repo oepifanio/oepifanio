@@ -31,22 +31,22 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     <td width="25%" valign="top">
       <sub><code>REDM · FIVEM</code></sub><br><br>
       <b>Servidores de roleplay</b><br>
-      <sub>Programação em Lua e JavaScript: sistemas de gameplay, interfaces (NUI) e integração com banco de dados.</sub>
+      Programação em Lua e JavaScript: sistemas de gameplay, interfaces (NUI) e integração com banco de dados.
     </td>
     <td width="25%" valign="top">
       <sub><code>WEB · MOBILE · SAAS</code></sub><br><br>
       <b>Sites, apps e sistemas</b><br>
-      <sub>Aplicações web, apps mobile, sistemas de gestão e produtos SaaS com interface clara e rápida.</sub>
+      Aplicações web, apps mobile, sistemas de gestão e produtos SaaS com interface clara e rápida.
     </td>
     <td width="25%" valign="top">
       <sub><code>BOTS · AUTOMAÇÃO</code></sub><br><br>
       <b>Bots e automações</b><br>
-      <sub>Bots para Discord, WhatsApp e Telegram, integrações com APIs e automações que economizam tempo no dia a dia.</sub>
+      Bots para Discord, WhatsApp e Telegram, integrações com APIs e automações que economizam tempo no dia a dia.
     </td>
     <td width="25%" valign="top">
       <sub><code>DADOS</code></sub><br><br>
       <b>Banco e indicadores</b><br>
-      <sub>Modelagem em SQL e dashboards que transformam números em informação fácil de entender.</sub>
+      Modelagem em SQL e dashboards que transformam números em informação fácil de entender.
     </td>
   </tr>
 </table>
