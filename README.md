@@ -10,7 +10,7 @@
 
 <br>
 
-### `01` &nbsp;Sobre
+### <img src="./assets/selos/n01.svg" alt="01" height="28" /> &nbsp;Sobre
 
 Analista de dados na formação, **desenvolvedor por escolha**. O que me move é construir soluções que resolvam problemas reais, não só que funcionem no papel.
 
@@ -24,7 +24,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 
 <br>
 
-### `02` &nbsp;No que eu trabalho
+### <img src="./assets/selos/n02.svg" alt="02" height="28" /> &nbsp;No que eu trabalho
 
 <table>
   <tr>
@@ -49,13 +49,13 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 
 <br>
 
-### `03` &nbsp;Stack
+### <img src="./assets/selos/n03.svg" alt="03" height="28" /> &nbsp;Stack
 
 <img src="./assets/stack-syne.svg" alt="Stack: Dados (Python, SQL, MySQL, PostgreSQL, SQLite), Front-end (JavaScript, TypeScript, React, Refine, HTML5, CSS), Back-end e Games (Node.js, Express, Lua, RedM, FiveM), Cloud (Cloudflare, R2, Workers), Ferramentas (Git, GitHub, VS Code, ESLint)" width="100%" />
 
 <br>
 
-### `04` &nbsp;Atividade
+### <img src="./assets/selos/n04.svg" alt="04" height="28" /> &nbsp;Atividade
 
 <div align="center">
 
@@ -77,14 +77,14 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 
 <br>
 
-### `05` &nbsp;Principais projetos
+### <img src="./assets/selos/n05.svg" alt="05" height="28" /> &nbsp;Principais projetos
 
 <table>
   <tr>
     <td colspan="3">
       <br>
       <img src="./assets/downtown-roleplay.png" alt="Logo Downtown Roleplay" height="96" align="left" />
-      &nbsp;&nbsp;<img src="https://img.shields.io/badge/ECOSSISTEMA-1F6FB2?style=for-the-badge" alt="ECOSSISTEMA" height="24" /> <img src="https://img.shields.io/badge/3_REPOSIT%C3%93RIOS-1F6FB2?style=for-the-badge" alt="3 REPOSITÓRIOS" height="24" />
+      &nbsp;&nbsp;<img src="./assets/selos/ecossistema.svg" alt="ECOSSISTEMA" height="28" /> <img src="./assets/selos/3-repositorios.svg" alt="3 REPOSITÓRIOS" height="28" />
       <h3>&nbsp;&nbsp;Downtown Roleplay</h3>
       &nbsp;&nbsp;Site · Sistema interno de Dev · Servidor RedM
       <br clear="left"><br>
@@ -135,7 +135,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     <td colspan="3">
       <br>
       <img src="./assets/pingou.png" alt="Logo Pingou" height="96" align="left" />
-      &nbsp;&nbsp;<img src="https://img.shields.io/badge/PLATAFORMA-1F6FB2?style=for-the-badge" alt="PLATAFORMA" height="24" /> <img src="https://img.shields.io/badge/PROT%C3%93TIPO_NO_AR-1F6FB2?style=for-the-badge" alt="PROTÓTIPO NO AR" height="24" />
+      &nbsp;&nbsp;<img src="./assets/selos/plataforma.svg" alt="PLATAFORMA" height="28" /> <img src="./assets/selos/prototipo-no-ar.svg" alt="PROTÓTIPO NO AR" height="28" />
       <h3>&nbsp;&nbsp;Pingou</h3>
       &nbsp;&nbsp;Pix e ferramentas para todo tipo de live
       <br clear="left"><br>
@@ -185,7 +185,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     <td width="50%" valign="top">
       <br>
       <img src="./assets/dash-player.png" alt="Logo Dash Player" height="72" align="left" />
-      &nbsp;&nbsp;<img src="https://img.shields.io/badge/PRODUTO_%C2%B7_FIVEM_%C2%B7_REDM-1F6FB2?style=for-the-badge" alt="PRODUTO · FIVEM · REDM" height="24" />
+      &nbsp;&nbsp;<img src="./assets/selos/produto-fivem-redm.svg" alt="PRODUTO · FIVEM · REDM" height="28" />
       <h3>&nbsp;&nbsp;Dash Player</h3>
       &nbsp;&nbsp;O painel que pertence ao player
       <br clear="left"><br>
@@ -197,7 +197,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     <td width="50%" valign="top">
       <br>
       <img src="./assets/catimbo.png" alt="Logo Catimbó" height="72" align="left" />
-      &nbsp;&nbsp;<img src="https://img.shields.io/badge/BOT_DE_DISCORD_%C2%B7_REDM-1F6FB2?style=for-the-badge" alt="BOT DE DISCORD · REDM" height="24" />
+      &nbsp;&nbsp;<img src="./assets/selos/bot-de-discord-redm.svg" alt="BOT DE DISCORD · REDM" height="28" />
       <h3>&nbsp;&nbsp;Bot Catimbó</h3>
       &nbsp;&nbsp;Atendimento e gestão de uma cidade RedM
       <br clear="left"><br>
@@ -225,7 +225,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 
 <br>
 
-### `06` &nbsp;Contato
+### <img src="./assets/selos/n06.svg" alt="06" height="28" /> &nbsp;Contato
 
 <div align="center">
 
