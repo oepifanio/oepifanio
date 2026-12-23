@@ -90,7 +90,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
       <img src="./assets/downtown-roleplay.png" alt="Logo Downtown Roleplay" height="96" align="left" />
       &nbsp;&nbsp;<sub><code>ECOSSISTEMA</code> &nbsp; <code>3 REPOSITÓRIOS</code></sub>
       <h3>&nbsp;&nbsp;Downtown Roleplay</h3>
-      <sub>&nbsp;&nbsp;Site · Sistema interno de Dev · Servidor RedM</sub>
+      &nbsp;&nbsp;Site · Sistema interno de Dev · Servidor RedM
       <br clear="left"><br>
       <p>Mais do que um servidor de roleplay, a Downtown é um <b>ecossistema completo</b> que desenvolvo e mantenho de ponta a ponta, em parceria com o Saulo Peixoto. São três frentes em repositórios separados, que funcionam como um produto só: o <b>site</b> é a porta de entrada da comunidade, o <b>sistema interno de Dev</b> organiza o trabalho da equipe por trás do projeto e o <b>servidor</b> entrega a experiência dentro do jogo. Cada parte tem sua própria stack, mas todas compartilham a mesma base de dados, identidade visual e padrão de código.</p>
     </td>
@@ -99,7 +99,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     <td width="33%" valign="top">
       <sub><code>01 · SITE</code></sub>
       <h4>Portal da comunidade</h4>
-      <sub>Apresentação do servidor, informações para novos jogadores e canal oficial da comunidade, com front-end responsivo e assets servidos pela Cloudflare.</sub>
+      Apresentação do servidor, informações para novos jogadores e canal oficial da comunidade, com front-end responsivo e assets servidos pela Cloudflare.
       <br><br>
       <img src="https://img.shields.io/badge/React-101827?style=flat-square&logo=react&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-101827?style=flat-square&logo=javascript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/HTML5-101827?style=flat-square&logo=html5&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/CSS-101827?style=flat-square&logo=css&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Cloudflare-101827?style=flat-square&logo=cloudflare&logoColor=D1D5DB" />
       <br><br>
@@ -107,7 +107,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     <td width="33%" valign="top">
       <sub><code>02 · SISTEMA INTERNO</code></sub>
       <h4>Plataforma de Dev</h4>
-      <sub>Painel interno da equipe construído com Refine e TypeScript: gestão do projeto, dados centralizados e um front-end padronizado com lint para manter a base de código consistente.</sub>
+      Painel interno da equipe construído com Refine e TypeScript: gestão do projeto, dados centralizados e um front-end padronizado com lint para manter a base de código consistente.
       <br><br>
       <img src="https://img.shields.io/badge/TypeScript-101827?style=flat-square&logo=typescript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/React-101827?style=flat-square&logo=react&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Refine-101827?style=flat-square&logo=refine&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/HTML5-101827?style=flat-square&logo=html5&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/CSS-101827?style=flat-square&logo=css&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/ESLint-101827?style=flat-square&logo=eslint&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Node.js-101827?style=flat-square&logo=nodedotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Express-101827?style=flat-square&logo=express&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/MySQL-101827?style=flat-square&logo=mysql&logoColor=D1D5DB" />
       <br><br>
@@ -115,7 +115,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     <td width="33%" valign="top">
       <sub><code>03 · SERVIDOR</code></sub>
       <h4>Servidor RedM</h4>
-      <sub>Repositório próprio com os sistemas de gameplay, as interfaces (NUI) e a integração com o banco de dados, tudo feito sob medida para a cidade.</sub>
+      Repositório próprio com os sistemas de gameplay, as interfaces (NUI) e a integração com o banco de dados, tudo feito sob medida para a cidade.
       <br><br>
       <img src="https://img.shields.io/badge/RedM-101827?style=flat-square" /> <img src="https://img.shields.io/badge/Lua-101827?style=flat-square&logo=lua&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-101827?style=flat-square&logo=javascript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/TypeScript-101827?style=flat-square&logo=typescript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/React-101827?style=flat-square&logo=react&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/HTML5-101827?style=flat-square&logo=html5&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/CSS-101827?style=flat-square&logo=css&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Node.js-101827?style=flat-square&logo=nodedotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/MySQL-101827?style=flat-square&logo=mysql&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/SQL-101827?style=flat-square" />
       <br><br>
@@ -142,9 +142,9 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
       <img src="./assets/dash-player.png" alt="Logo Dash Player" height="72" align="left" />
       &nbsp;&nbsp;<sub><code>PRODUTO · FIVEM · REDM</code></sub>
       <h3>&nbsp;&nbsp;Dash Player</h3>
-      <sub>&nbsp;&nbsp;O painel que pertence ao player</sub>
+      &nbsp;&nbsp;O painel que pertence ao player
       <br clear="left"><br>
-      <sub>Plataforma que centraliza dados, progresso e identidade do jogador em um único painel, atualizado em tempo real, com controle e monetização para o dono do servidor.</sub>
+      Plataforma que centraliza dados, progresso e identidade do jogador em um único painel, atualizado em tempo real, com controle e monetização para o dono do servidor.
       <br><br>
       <img src="https://img.shields.io/badge/FiveM-101827?style=flat-square&logo=fivem&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/RedM-101827?style=flat-square" /> <img src="https://img.shields.io/badge/React-101827?style=flat-square&logo=react&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Node.js-101827?style=flat-square&logo=nodedotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/MySQL-101827?style=flat-square&logo=mysql&logoColor=D1D5DB" />
       <br><br>
@@ -154,9 +154,9 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
       <img src="./assets/portfolio.svg" alt="Logo Portfólio { E }" height="72" align="left" />
       &nbsp;&nbsp;<sub><code>SITE PESSOAL</code></sub>
       <h3>&nbsp;&nbsp;Portfólio { E }</h3>
-      <sub>&nbsp;&nbsp;Design · Front-end · Marca</sub>
+      &nbsp;&nbsp;Design · Front-end · Marca
       <br clear="left"><br>
-      <sub>Meu site pessoal: identidade em ciano e azul elétrico, marca { E }, animações e um resumo do que faço, da stack aos projetos.</sub>
+      Meu site pessoal: identidade em ciano e azul elétrico, marca { E }, animações e um resumo do que faço, da stack aos projetos.
       <br><br>
       <img src="https://img.shields.io/badge/HTML5-101827?style=flat-square&logo=html5&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/CSS-101827?style=flat-square&logo=css&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-101827?style=flat-square&logo=javascript&logoColor=D1D5DB" />
       <br><br>
@@ -165,12 +165,12 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
   <tr>
     <td width="50%" align="center">
       <br>
-      <a href="https://www.dashplayer.com.br/"><img src="./assets/botoes/visitar-site-syne.svg" alt="Visitar site" height="40" /></a>
+      <a href="https://www.dashplayer.com.br/"><img src="./assets/botoes/visitar-site-v2.svg" alt="Visitar site" height="40" /></a>
       <br><br>
     </td>
     <td width="50%" align="center">
       <br>
-      <a href="https://oepifanio.com.br/"><img src="./assets/botoes/visitar-site-syne.svg" alt="Visitar site" height="40" /></a>
+      <a href="https://oepifanio.com.br/"><img src="./assets/botoes/visitar-site-v2.svg" alt="Visitar site" height="40" /></a>
       <br><br>
     </td>
   </tr>
