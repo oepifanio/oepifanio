@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/header-logo.svg" alt="Lucas Epifânio — Software · Dados · Produto" width="100%" />
+<img src="./assets/header-logo-az.svg" alt="Lucas Epifânio — Software · Dados · Produto" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00CFFF&center=true&vCenter=true&width=720&lines=C%C3%B3digo+que+sai+do+papel+e+vai+pro+ar;Servidores+RedM+feitos+sob+medida;Dashboards+que+mostram+o+que+importa;Aprendendo+algo+novo+todo+dia" alt="Digitando..." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=86AFCB&center=true&vCenter=true&width=720&lines=C%C3%B3digo+que+sai+do+papel+e+vai+pro+ar;Servidores+RedM+feitos+sob+medida;Dashboards+que+mostram+o+que+importa;Aprendendo+algo+novo+todo+dia" alt="Digitando..." />
 
 <br>
 
@@ -19,7 +19,7 @@ Gosto de pegar um problema complicado e entregar algo **simples de usar**, útil
 Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **automações**, **bots para Discord, WhatsApp e Telegram**, **sistemas de gestão** e **produtos SaaS**, além de programar para **servidores RedM e FiveM** (scripts, interfaces e integração com banco de dados). Em todos eles busco o mesmo: processos organizados, entrega eficiente e uma experiência boa para quem usa.
 
 <div align="center">
-  <img src="./assets/terminal-bots.svg" alt="lucas.config.js — perfil" width="88%" />
+  <img src="./assets/terminal-bots-az.svg" alt="lucas.config.js — perfil" width="88%" />
 </div>
 
 <br>
@@ -51,7 +51,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 
 ### <img src="./assets/secoes/s03.svg" alt="03 Stack" width="100%" />
 
-<img src="./assets/stack-syne.svg" alt="Stack: Dados (Python, SQL, MySQL, PostgreSQL, SQLite), Front-end (JavaScript, TypeScript, React, Refine, HTML5, CSS), Back-end e Games (Node.js, Express, Lua, RedM, FiveM), Cloud (Cloudflare, R2, Workers), Ferramentas (Git, GitHub, VS Code, ESLint)" width="100%" />
+<img src="./assets/stack-syne-az.svg" alt="Stack: Dados (Python, SQL, MySQL, PostgreSQL, SQLite), Front-end (JavaScript, TypeScript, React, Refine, HTML5, CSS), Back-end e Games (Node.js, Express, Lua, RedM, FiveM), Cloud (Cloudflare, R2, Workers), Ferramentas (Git, GitHub, VS Code, ESLint)" width="100%" />
 
 <br>
 
@@ -59,11 +59,11 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=oepifanio&hide_border=true&border_radius=12&background=080B12&stroke=153443&ring=00CFFF&fire=00CFFF&currStreakNum=F3F4F6&sideNums=F3F4F6&currStreakLabel=D1D5DB&sideLabels=8BA3B8&dates=6B7280&locale=pt_BR" />
+<img src="https://streak-stats.demolab.com/?user=oepifanio&hide_border=true&border_radius=12&background=080B12&stroke=153443&ring=86AFCB&fire=86AFCB&currStreakNum=F3F4F6&sideNums=F3F4F6&currStreakLabel=D1D5DB&sideLabels=8BA3B8&dates=6B7280&locale=pt_BR" />
 
 <br><br>
 
-<img src="https://ghchart.rshah.org/00CFFF/oepifanio" alt="Contribuições no último ano" width="100%" />
+<img src="https://ghchart.rshah.org/86AFCB/oepifanio" alt="Contribuições no último ano" width="100%" />
 
 <br><br>
 
@@ -120,8 +120,8 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
   <tr>
     <td colspan="3" align="center">
       <br>
-      <a href="https://downtownroleplay.com.br/"><img src="./assets/botoes/site-v2.svg?v=2" alt="Site" height="40" /></a>
-      <a href="https://connect.downtownroleplay.com.br/"><img src="./assets/botoes/conectar-v2.svg?v=2" alt="Conectar ao servidor" height="40" /></a>
+      <a href="https://downtownroleplay.com.br/"><img src="./assets/botoes/site-v2-az.svg?v=2" alt="Site" height="40" /></a>
+      <a href="https://connect.downtownroleplay.com.br/"><img src="./assets/botoes/conectar-v2-az.svg?v=2" alt="Conectar ao servidor" height="40" /></a>
       <br><br>
     </td>
   </tr>
@@ -171,8 +171,8 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
   <tr>
     <td colspan="3" align="center">
       <br>
-      <a href="https://pingou.oepifaniodev.workers.dev"><img src="./assets/botoes/visitar-site-v2.svg" alt="Visitar site" height="40" /></a>
-      <a href="https://github.com/Pingou-Live"><img src="./assets/botoes/ver-github.svg" alt="Ver no GitHub" height="40" /></a>
+      <a href="https://pingou.oepifaniodev.workers.dev"><img src="./assets/botoes/visitar-site-v2-az.svg" alt="Visitar site" height="40" /></a>
+      <a href="https://github.com/Pingou-Live"><img src="./assets/botoes/ver-github-az.svg" alt="Ver no GitHub" height="40" /></a>
       <br><br>
     </td>
   </tr>
@@ -212,7 +212,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
   <tr>
     <td width="50%" align="center">
       <br>
-      <a href="https://www.dashplayer.com.br/"><img src="./assets/botoes/visitar-site-v2.svg" alt="Visitar site" height="40" /></a>
+      <a href="https://www.dashplayer.com.br/"><img src="./assets/botoes/visitar-site-v2-az.svg" alt="Visitar site" height="40" /></a>
       <br><br>
     </td>
     <td width="50%" align="center">
