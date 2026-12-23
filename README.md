@@ -120,8 +120,8 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
   <tr>
     <td colspan="3" align="center">
       <br>
-      <a href="https://downtownroleplay.com.br/"><img src="./assets/botoes/site-syne.svg?v=2" alt="Site" height="40" /></a>
-      <a href="https://connect.downtownroleplay.com.br/"><img src="./assets/botoes/conectar-servidor-syne.svg?v=2" alt="Conectar ao servidor" height="40" /></a>
+      <a href="https://downtownroleplay.com.br/"><img src="./assets/botoes/site-v2.svg?v=2" alt="Site" height="40" /></a>
+      <a href="https://connect.downtownroleplay.com.br/"><img src="./assets/botoes/conectar-v2.svg?v=2" alt="Conectar ao servidor" height="40" /></a>
       <br><br>
     </td>
   </tr>
