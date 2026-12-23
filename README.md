@@ -134,48 +134,43 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 
 <br>
 
+<!-- NOVO PROJETO: os cards andam de 2 em 2. Copie um <table> inteiro abaixo, troque logo, textos, badges e link. -->
 <table>
   <tr>
-    <td colspan="3">
+    <td width="50%" valign="top">
       <br>
-      <img src="./assets/dash-player.png" alt="Logo Dash Player" height="96" align="left" />
-      &nbsp;&nbsp;<sub><code>PRODUTO</code> &nbsp; <code>FIVEM · REDM</code></sub>
+      <img src="./assets/dash-player.png" alt="Logo Dash Player" height="72" align="left" />
+      &nbsp;&nbsp;<sub><code>PRODUTO · FIVEM · REDM</code></sub>
       <h3>&nbsp;&nbsp;Dash Player</h3>
       <sub>&nbsp;&nbsp;O painel que pertence ao player</sub>
       <br clear="left"><br>
-      <p>Uma plataforma que centraliza a experiência do jogador em servidores <b>FiveM e RedM</b>: dados, progresso e identidade em um único painel, atualizado em tempo real. Para quem administra o servidor, traz controle, segurança e formas de monetizar, direto da base de dados que ele já usa.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <sub><code>01 · JOGADOR</code></sub>
-      <h4>Painel do player</h4>
-      <sub>Nível, XP, rank, conquistas, veículos, casas e empresas reunidos em um só painel, que cada jogador organiza do seu jeito.</sub>
+      <sub>Plataforma que centraliza dados, progresso e identidade do jogador em um único painel, atualizado em tempo real, com controle e monetização para o dono do servidor.</sub>
       <br><br>
-      <img src="https://img.shields.io/badge/FiveM-101827?style=flat-square&logo=fivem&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/RedM-101827?style=flat-square" />
+      <img src="https://img.shields.io/badge/FiveM-101827?style=flat-square&logo=fivem&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/RedM-101827?style=flat-square" /> <img src="https://img.shields.io/badge/React-101827?style=flat-square&logo=react&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Node.js-101827?style=flat-square&logo=nodedotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/MySQL-101827?style=flat-square&logo=mysql&logoColor=D1D5DB" />
       <br><br>
     </td>
-    <td width="33%" valign="top">
-      <sub><code>02 · ADMINISTRAÇÃO</code></sub>
-      <h4>Controle do servidor</h4>
-      <sub>Permissões por cargo, módulos que ligam e desligam, planos VIP e logs em tempo real no Discord.</sub>
+    <td width="50%" valign="top">
+      <br>
+      <img src="./assets/portfolio.svg" alt="Logo Portfólio { E }" height="72" align="left" />
+      &nbsp;&nbsp;<sub><code>SITE PESSOAL</code></sub>
+      <h3>&nbsp;&nbsp;Portfólio { E }</h3>
+      <sub>&nbsp;&nbsp;Design · Front-end · Marca</sub>
+      <br clear="left"><br>
+      <sub>Meu site pessoal: identidade em ciano e azul elétrico, marca { E }, animações e um resumo do que faço, da stack aos projetos.</sub>
       <br><br>
-      <img src="https://img.shields.io/badge/Discord-101827?style=flat-square&logo=discord&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/VIP-101827?style=flat-square" />
-      <br><br>
-    </td>
-    <td width="33%" valign="top">
-      <sub><code>03 · TÉCNICO</code></sub>
-      <h4>Leve e adaptável</h4>
-      <sub>Integração direta com a base SQL do servidor, arquitetura modular e independente de framework.</sub>
-      <br><br>
-      <img src="https://img.shields.io/badge/MySQL-101827?style=flat-square&logo=mysql&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/SQL-101827?style=flat-square" />
+      <img src="https://img.shields.io/badge/HTML5-101827?style=flat-square&logo=html5&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/CSS-101827?style=flat-square&logo=css&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-101827?style=flat-square&logo=javascript&logoColor=D1D5DB" />
       <br><br>
     </td>
   </tr>
   <tr>
-    <td colspan="3" align="center">
+    <td width="50%" align="center">
       <br>
       <a href="https://www.dashplayer.com.br/"><img src="./assets/botoes/visitar-site-syne.svg" alt="Visitar site" height="40" /></a>
+      <br><br>
+    </td>
+    <td width="50%" align="center">
+      <br>
+      <a href="https://oepifanio.com.br/"><img src="./assets/botoes/visitar-site-syne.svg" alt="Visitar site" height="40" /></a>
       <br><br>
     </td>
   </tr>
