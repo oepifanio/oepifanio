@@ -132,6 +132,56 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 <!-- NOVO PROJETO: os cards andam de 2 em 2. Copie um <table> inteiro abaixo, troque logo, textos, badges e link. -->
 <table>
   <tr>
+    <td colspan="3">
+      <br>
+      <img src="./assets/pingou.png" alt="Logo Pingou" height="96" align="left" />
+      &nbsp;&nbsp;<sub><code>PLATAFORMA</code> &nbsp; <code>PROTÓTIPO NO AR</code></sub>
+      <h3>&nbsp;&nbsp;Pingou</h3>
+      &nbsp;&nbsp;Pix e ferramentas para todo tipo de live
+      <br clear="left"><br>
+      <p>O Pingou junta tudo o que a live precisa em <b>um painel só</b>: o streamer cola um link no OBS e o público participa pelo chat ou pelo celular. Funciona com <b>Twitch e Kick</b>, e o YouTube vem em breve. Hoje o Pix ainda é de teste.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <sub><code>01 · PIX</code></sub>
+      <h4>Pingou Pix</h4>
+      Alertas com voz, vídeos na doação, playlist, metas, Subthon, roleta, sorteios e loja de pontos.
+      <br><br>
+      <img src="https://img.shields.io/badge/JavaScript-101827?style=flat-square&logo=javascript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Cloudflare_Workers-101827?style=flat-square&logo=cloudflareworkers&logoColor=D1D5DB" />
+      <br><br>
+    </td>
+    <td width="33%" valign="top">
+      <sub><code>02 · FUTEBOL</code></sub>
+      <h4>Pingou Torcida</h4>
+      A torcida joga junto: palpite do placar, escalação, faixa de gol, notas e craque do jogo.
+      <br><br>
+      <img src="https://img.shields.io/badge/Twitch-101827?style=flat-square&logo=twitch&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Kick-101827?style=flat-square&logo=kick&logoColor=D1D5DB" />
+      <br><br>
+    </td>
+    <td width="33%" valign="top">
+      <sub><code>03 · JOGOS</code></sub>
+      <h4>Jogos 3D do chat</h4>
+      14 jogos 3D em que o público joga direto pelo chat, sem instalar nada.
+      <br><br>
+      <img src="https://img.shields.io/badge/3D-101827?style=flat-square" /> <img src="https://img.shields.io/badge/OBS-101827?style=flat-square&logo=obsstudio&logoColor=D1D5DB" />
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center">
+      <br>
+      <a href="https://pingou.oepifaniodev.workers.dev"><img src="./assets/botoes/visitar-site-v2.svg" alt="Visitar site" height="40" /></a>
+      <a href="https://github.com/Pingou-Live"><img src="./assets/botoes/ver-github.svg" alt="Ver no GitHub" height="40" /></a>
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<table>
+  <tr>
     <td width="50%" valign="top">
       <br>
       <img src="./assets/dash-player.png" alt="Logo Dash Player" height="72" align="left" />
@@ -146,14 +196,16 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     </td>
     <td width="50%" valign="top">
       <br>
-      <img src="./assets/pingou.png" alt="Logo Pingou" height="72" align="left" />
-      &nbsp;&nbsp;<sub><code>PLATAFORMA · LIVE</code></sub>
-      <h3>&nbsp;&nbsp;Pingou</h3>
-      &nbsp;&nbsp;Pix e ferramentas para lives
+      <img src="./assets/catimbo.png" alt="Logo Catimbó" height="72" align="left" />
+      &nbsp;&nbsp;<sub><code>BOT DE DISCORD · REDM</code></sub>
+      <h3>&nbsp;&nbsp;Bot Catimbó</h3>
+      &nbsp;&nbsp;Atendimento e gestão de uma cidade RedM
       <br clear="left"><br>
-      Alertas com voz, metas, roleta, sorteios, loja de pontos e jogos 3D de chat para Twitch e Kick, tudo em um painel só. Protótipo no ar, com Pix ainda em teste.
+      Bot com tickets e histórico das conversas, whitelist integrada ao RSGCore, verificação por captcha, status do servidor, PIX, sorteios, lembretes, sugestões e logs. Tudo é configurado pelo próprio Discord.
       <br><br>
-      <img src="https://img.shields.io/badge/Cloudflare_Workers-101827?style=flat-square&logo=cloudflareworkers&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/JavaScript-101827?style=flat-square&logo=javascript&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Twitch-101827?style=flat-square&logo=twitch&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Kick-101827?style=flat-square&logo=kick&logoColor=D1D5DB" />
+      <img src="https://img.shields.io/badge/Discord.js-101827?style=flat-square&logo=discorddotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Node.js-101827?style=flat-square&logo=nodedotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/MySQL-101827?style=flat-square&logo=mysql&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/RedM-101827?style=flat-square" />
+      <br><br>
+      <sub><code>REPOSITÓRIO PRIVADO</code></sub>
       <br><br>
     </td>
   </tr>
@@ -165,25 +217,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
     </td>
     <td width="50%" align="center">
       <br>
-      <a href="https://github.com/Pingou-Live"><img src="./assets/botoes/ver-github.svg" alt="Ver no GitHub" height="40" /></a>
-      <br><br>
-    </td>
-  </tr>
-</table>
-<table>
-  <tr>
-    <td width="100%" valign="top">
-      <br>
-      <img src="./assets/catimbo.png" alt="Logo Catimbó" height="72" align="left" />
-      &nbsp;&nbsp;<sub><code>BOT DE DISCORD · REDM</code></sub>
-      <h3>&nbsp;&nbsp;Bot Catimbó</h3>
-      &nbsp;&nbsp;Atendimento e gestão de uma cidade RedM
-      <br clear="left"><br>
-      Bot com tickets e histórico das conversas, whitelist integrada ao RSGCore, verificação por captcha, status do servidor, PIX, sorteios, lembretes, sugestões e logs. Tudo é configurado pelo próprio Discord.
-      <br><br>
-      <img src="https://img.shields.io/badge/Discord.js-101827?style=flat-square&logo=discorddotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/Node.js-101827?style=flat-square&logo=nodedotjs&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/MySQL-101827?style=flat-square&logo=mysql&logoColor=D1D5DB" /> <img src="https://img.shields.io/badge/RedM-101827?style=flat-square" />
-      <br><br>
-      <sub><code>REPOSITÓRIO PRIVADO</code></sub>
+      <sub><code>SEM LINK PÚBLICO</code></sub>
       <br><br>
     </td>
   </tr>
