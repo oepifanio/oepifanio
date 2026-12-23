@@ -29,19 +29,19 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 <table>
   <tr>
     <td width="25%" valign="top">
-      <img src="./assets/cards/redm.svg" alt="REDM · FIVEM: Servidores de roleplay" width="100%" /><br><br>
+      <img src="./assets/cards/redm-v2.svg" alt="REDM · FIVEM: Servidores de roleplay" width="100%" /><br><br>
       Programação em Lua e JavaScript: sistemas de gameplay, interfaces (NUI) e integração com banco de dados.
     </td>
     <td width="25%" valign="top">
-      <img src="./assets/cards/web.svg" alt="WEB · MOBILE · SAAS: Sites, apps e sistemas" width="100%" /><br><br>
+      <img src="./assets/cards/web-v2.svg" alt="WEB · MOBILE · SAAS: Sites, apps e sistemas" width="100%" /><br><br>
       Aplicações web, apps mobile, sistemas de gestão e produtos SaaS com interface clara e rápida.
     </td>
     <td width="25%" valign="top">
-      <img src="./assets/cards/bots.svg" alt="BOTS · AUTOMAÇÃO: Bots e automações" width="100%" /><br><br>
+      <img src="./assets/cards/bots-v2.svg" alt="BOTS · AUTOMAÇÃO: Bots e automações" width="100%" /><br><br>
       Bots para Discord, WhatsApp e Telegram, integrações com APIs e automações que economizam tempo no dia a dia.
     </td>
     <td width="25%" valign="top">
-      <img src="./assets/cards/dados.svg" alt="DADOS: Banco e indicadores" width="100%" /><br><br>
+      <img src="./assets/cards/dados-v2.svg" alt="DADOS: Banco e indicadores" width="100%" /><br><br>
       Modelagem em SQL e dashboards que transformam números em informação fácil de entender.
     </td>
   </tr>
