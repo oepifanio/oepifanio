@@ -10,7 +10,7 @@
 
 <br>
 
-### <img src="./assets/selos/n01.svg" alt="01" height="28" /> &nbsp;Sobre
+### <img src="./assets/secoes/s01.svg" alt="01 Sobre" width="100%" />
 
 Analista de dados na formação, **desenvolvedor por escolha**. O que me move é construir soluções que resolvam problemas reais, não só que funcionem no papel.
 
@@ -24,7 +24,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 
 <br>
 
-### <img src="./assets/selos/n02.svg" alt="02" height="28" /> &nbsp;No que eu trabalho
+### <img src="./assets/secoes/s02.svg" alt="02 No que eu trabalho" width="100%" />
 
 <table>
   <tr>
@@ -49,13 +49,13 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 
 <br>
 
-### <img src="./assets/selos/n03.svg" alt="03" height="28" /> &nbsp;Stack
+### <img src="./assets/secoes/s03.svg" alt="03 Stack" width="100%" />
 
 <img src="./assets/stack-syne.svg" alt="Stack: Dados (Python, SQL, MySQL, PostgreSQL, SQLite), Front-end (JavaScript, TypeScript, React, Refine, HTML5, CSS), Back-end e Games (Node.js, Express, Lua, RedM, FiveM), Cloud (Cloudflare, R2, Workers), Ferramentas (Git, GitHub, VS Code, ESLint)" width="100%" />
 
 <br>
 
-### <img src="./assets/selos/n04.svg" alt="04" height="28" /> &nbsp;Atividade
+### <img src="./assets/secoes/s04.svg" alt="04 Atividade" width="100%" />
 
 <div align="center">
 
@@ -77,7 +77,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 
 <br>
 
-### <img src="./assets/selos/n05.svg" alt="05" height="28" /> &nbsp;Principais projetos
+### <img src="./assets/secoes/s05.svg" alt="05 Principais projetos" width="100%" />
 
 <table>
   <tr>
@@ -225,7 +225,7 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
 
 <br>
 
-### <img src="./assets/selos/n06.svg" alt="06" height="28" /> &nbsp;Contato
+### <img src="./assets/secoes/s06.svg" alt="06 Contato" width="100%" />
 
 <div align="center">
 
