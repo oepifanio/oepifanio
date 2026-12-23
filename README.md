@@ -16,10 +16,10 @@ Analista de dados na formação, **desenvolvedor por escolha**. O que me move é
 
 Gosto de pegar um problema complicado e entregar algo **simples de usar**, útil e bem feito por dentro.
 
-Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **automações**, **sistemas de gestão** e **produtos SaaS**, além de programar para **servidores RedM e FiveM** (scripts, interfaces e integração com banco de dados). Em todos eles busco o mesmo: processos organizados, entrega eficiente e uma experiência boa para quem usa.
+Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **automações**, **bots para Discord, WhatsApp e Telegram**, **sistemas de gestão** e **produtos SaaS**, além de programar para **servidores RedM e FiveM** (scripts, interfaces e integração com banco de dados). Em todos eles busco o mesmo: processos organizados, entrega eficiente e uma experiência boa para quem usa.
 
 <div align="center">
-  <img src="./assets/terminal-syne.svg" alt="lucas.config.js — perfil" width="88%" />
+  <img src="./assets/terminal-bots.svg" alt="lucas.config.js — perfil" width="88%" />
 </div>
 
 <br>
@@ -34,14 +34,14 @@ Hoje meu dia a dia passa por **sites e aplicações web**, **apps mobile**, **au
       <sub>Programação em Lua e JavaScript: sistemas de gameplay, interfaces (NUI) e integração com banco de dados.</sub>
     </td>
     <td width="25%" valign="top">
-      <sub><code>WEB · MOBILE</code></sub><br><br>
-      <b>Sites e aplicativos</b><br>
-      <sub>Aplicações web e apps mobile pensados para quem vai usar no dia a dia, com interface clara e rápida.</sub>
+      <sub><code>WEB · MOBILE · SAAS</code></sub><br><br>
+      <b>Sites, apps e sistemas</b><br>
+      <sub>Aplicações web, apps mobile, sistemas de gestão e produtos SaaS com interface clara e rápida.</sub>
     </td>
     <td width="25%" valign="top">
-      <sub><code>SAAS · GESTÃO</code></sub><br><br>
-      <b>Sistemas e automações</b><br>
-      <sub>Sistemas de gestão, produtos SaaS e automações que organizam processos e economizam tempo.</sub>
+      <sub><code>BOTS · AUTOMAÇÃO</code></sub><br><br>
+      <b>Bots e automações</b><br>
+      <sub>Bots para Discord, WhatsApp e Telegram, integrações com APIs e automações que economizam tempo no dia a dia.</sub>
     </td>
     <td width="25%" valign="top">
       <sub><code>DADOS</code></sub><br><br>
